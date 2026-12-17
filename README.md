@@ -4,7 +4,7 @@
 
 **English** | [한국어](README-KO.md)
 
-**Note:** Written in 2020 and last updated in March 2021. The toolchain versions and commands below reflect that time. In December 2026 the TypeScript code was refactored and tests were added, without changing what the tool does.
+**Note:** Written in 2020 and last updated in March 2021. The toolchain versions and commands below reflect that time.
 
 ---
 
