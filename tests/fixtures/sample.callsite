@@ -1,0 +1,68 @@
+"func1" : {
+	"Type": {
+		"ret" : "i32"
+		,"args" : [
+			"i32"
+		]
+	}
+	,"Calls": [
+	]
+}
+,"func2" : {
+	"Type": {
+		"ret" : "i16"
+		,"args" : [
+			"i16"
+		]
+	}
+	,"Calls": [
+	]
+}
+,"func3" : {
+	"Type": {
+		"ret" : "i8"
+		,"args" : [
+			"i32"
+		]
+	}
+	,"Calls": [
+	]
+}
+,"func4" : {
+	"Type": {
+		"ret" : "i16"
+		,"args" : [
+			"i16"
+		]
+	}
+	,"Calls": [
+	]
+}
+,"call_fn" : {
+	"Type": {
+		"ret" : "i32"
+		,"args" : [
+			"i32"
+			,"i32"
+		]
+	}
+	,"Calls": [
+			{"ret" : "i32"
+			,"args" : [
+				"i32"
+			]
+			}
+	]
+}
+,"check_index_range" : {
+	"Type": {
+		"ret" : "void"
+		,"args" : [
+			"i32"
+			,"i32"
+			,"i32"
+		]
+	}
+	,"Calls": [
+	]
+}

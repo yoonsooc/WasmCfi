@@ -2,7 +2,11 @@
   "compilerOptions": {
     "module": "commonjs",
     "target": "es2019",
+    "lib": ["es2019"],
+    "strict": true,
+    "types": ["node"],
     "sourceMap": true,
+    "rootDir": "src/module",
     "outDir": "dist"
   },
   "include": ["src/module/**/*"],

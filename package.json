@@ -2,17 +2,17 @@
   "name": "wasmcfi",
   "version": "1.0.0",
   "description": "WebAssembly CFI generator(TS)",
-  "main": "index.js",
+  "main": "dist/Wasmcfigen.js",
   "repository": "https://github.com/YoonsooChang/WasmCfi.git",
   "author": "YoonsooChang <ysc9606@pusan.ac.kr>",
   "license": "MIT",
   "scripts": {
-    "build": "tsc"
-  },
-  "dependencies": {
-    "typescript": "^4.2.2"
+    "build": "tsc",
+    "test": "tsc && node --test"
   },
   "devDependencies": {
-    "@types/node": "^14.14.31"
+    "@types/node": "^20.19.43",
+    "typescript": "^6.0.3",
+    "wabt": "^1.0.39"
   }
 }
